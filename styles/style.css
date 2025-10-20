@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+    height: 300vh;
+}
+
+.bo2{
+    width: 100%;
+    min-height: 90vh;
+    aspect-ratio: 16/9;
+    background-color: black;
+}
+
+.bo2-background{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(30%);
+}
+
+.bo2-content{
+    position: absolute;
+    top: 28%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.bo2-content h1{
+    font-family: 'Black Ops One', sans-serif;
+    color: antiquewhite;
+    font-size: 3rem;
+    
+}
+.bo2-content p{
+    font-family: 'Black Ops One', sans-serif;
+    color: rgb(226, 140, 28);
+    font-size: 2rem;
+    font-weight: 300;
+}
+
+.accueil h1{
+  position: absolute;
+  top: 2%;
+  left: 4%; 
+  font-family: 'Black Ops One', sans-serif;
+  color: rgb(226, 140, 28);
+  margin: 0;
+  font-size: 5rem;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    right: 0;
+    flex-direction: row;
+    color: antiquewhite;
+    position: absolute;  
+    top: 2%;            
+    width: 50%;         
+
+}
+.container button{
+    font-family: 'Black Ops One', sans-serif;
+  background: none;       
+  border: none;           
+  color: antiquewhite;          
+  font-size: 1rem;
+  cursor: pointer;        
+}
+
+.container a{
+  font-family: 'Black Ops One', sans-serif;
+  color:antiquewhite;  
+  text-decoration: none ;  
+  font-size: 1.5rem;      
+}
+.container button{
+  font-family: 'Black Ops One', sans-serif;
+  color:antiquewhite;  
+  text-decoration: none ;  
+  font-size: 1.5rem;  
+}
+
+.container a:hover{
+    color: rgb(226, 140, 28);
+    text-decoration: underline;
+
+}
+.container button:hover{
+    color: rgb(226, 140, 28);
+    text-decoration: underline;
+}
+
+.section{
+    padding: 100px ;
+    background-color: rgb(39, 39, 39);
+}
+
+.boxed{
+    max-width: 1280px 0;
+    margin-inline:auto;
+}
+
+hr{
+    color: rgb(226, 140, 28);
+}
+
+.w40{
+
+  color:antiquewhite;  
+  text-decoration: none ;  
+  font-size: 1.5rem; 
+}
+
+.w60{
+
+  color:antiquewhite;  
+  text-decoration: none ;  
+  font-size: 1.5rem; 
+}
+html{
+  scroll-behavior: smooth
+}
+.email h3{
+  font-family: 'Black Ops One', sans-serif;
+  color:antiquewhite;  
+  text-decoration: none ;  
+  font-size: 1.5rem; 
+  text-align: center;
+}
+
+.project a {
+    display: flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      font-family: 'Black Ops One', sans-serif;
+      color: rgb(226, 140, 28);
+      height: 400px;
+      width: 400px;
+      border: 2px solid rgb(226, 140, 28);
+      border-radius: 10%;
+      font-size: 4rem;
+      background-color: rgb(32, 32, 32);
+      transition: all 0.4s ease;
+      box-shadow: 0 0 20px rgba(226, 140, 28, 0.3);
+      position:absolute;
+      top: 50%;
+      left: 39%;
+    }
+
+    .project a:hover {
+      background-color: rgb(226, 140, 28);
+      color: rgb(32, 32, 32);
+      transform: scale(1.05) rotate(2deg);
+      box-shadow: 0 0 40px rgba(226, 140, 28, 0.7);
+}
+
+@media (max-width: 1024px) {
+  .accueil h1 {
+    font-size: 3.5rem;
+    position: absolute;
+    top: 8%;
+    left: 28%;
+  }
+
+  .container {
+    width: 80%;
+    justify-content: space-between;
+    right: 10%;
+  }
+
+  .container a,
+  .container button {
+    font-size: 1.2rem;
+  }
+
+  .bo2-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .bo2-content p {
+    font-size: 1.5rem;
+  }
+
+  .project a {
+    width: 300px;
+    height: 300px;
+    font-size: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+
+
+
+
+
+
